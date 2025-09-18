@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;700;800&family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
+
+
+    <link rel="icon" type="image/png" href="image/OIP6.png" />
+    <title>Sewa Alat Berat & Mobil - Kontraktor Buk Ayu</title>
+
+    <style>
+      body {
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        margin: 0;
+        padding: 0;
+        background: #f8f9fa;
+        line-height: 1.6;
+      }
+
+      /* HEADER */
+header {
+  position: relative;
+  background: url("image/OIP9.jpg") no-repeat center center / cover;
+  height: 280px;
+  color: #fff;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Poppins', sans-serif;
+}
+
+header::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.55);
+}
+
+header h1 {
+  position: relative;
+  font-size: 2.8em;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  z-index: 1;
+  margin: 0;
+  color: #ffffff; /* putih solid */
+  text-shadow: 3px 3px 10px rgba(0, 0, 0, 0.9);
+}
+
+header p {
+  position: relative;
+  font-size: 1.3em;
+  font-weight: 600;
+  color: #f39c12; /* emas */
+  z-index: 1;
+  margin-top: 10px;
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+}
+
+/* NAVIGATION */
+nav {
+  background: #2c3e50;
+  padding: 12px;
+  text-align: center;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+nav a {
+  color: #ecf0f1;
+  margin: 0 18px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1.05em;
+  transition: 0.3s;
+  padding: 8px 14px;
+  border-radius: 6px;
+}
+
+nav a:hover {
+  background: #f39c12;
+  color: #fff;
+}
+
+nav a.active {
+  background: #e67e22;
+  color: #fff;
+}
+
+/* BANNER */
+.banner {
+  background: url("image/OIP7.jpg") center/cover no-repeat;
+  height: 350px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 20px;
+  border-top: 5px solid #f39c12;
+  border-bottom: 5px solid #f39c12;
+  background-position: center -300px;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.banner h2 {
+  font-size: 2.8em;         /* lebih besar */
+  font-weight: 800;
+  color: #ffffff;           /* putih bersih */
+  text-shadow: 3px 3px 12px rgba(0, 0, 0, 0.9);
+  margin: 0;
+}
+
+.banner p {
+  margin-top: 12px;
+  font-size: 1.4em;
+  font-weight: 600;
+  color: #f1c40f;           /* emas cerah */
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.85);
+}
+
+      /* SECTION */
+      .container {
+        padding: 40px 20px;
+        max-width: 1200px;
+        margin: auto;
+      }
+
+      .section {
+        margin-bottom: 60px;
+      }
+
+      .section h2 {
+        text-align: center;
+        font-size: 2.2em;
+        margin-bottom: 20px;
+        color: #2c3e50;
+        position: relative;
+      }
+
+      .section h2::after {
+        content: "";
+        display: block;
+        width: 80px;
+        height: 4px;
+        background: #f39c12;
+        margin: 10px auto 0;
+        border-radius: 2px;
+      }
+
+      .section p {
+        text-align: center;
+        font-size: 1.1em;
+        color: #555;
+        max-width: 800px;
+        margin: 0 auto;
+        line-height: 1.8;
+      }
+
+      /* GRID CARD */
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+        gap: 25px;
+      }
+      .card {
+        border: 1px solid #ddd;
+        border-radius: 12px;
+        overflow: hidden;
+        background: #fff;
+        box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+        transition: transform 0.2s;
+      }
+      .card:hover {
+        transform: translateY(-5px);
+      }
+      .card img {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+      }
+      .card-body {
+        padding: 20px;
+      }
+      .card-body h3 {
+        margin-top: 0;
+        color: #333;
+      }
+      .price {
+        margin-top: 10px;
+        font-weight: bold;
+        color: #f39c12;
+      }
+
+      /* CTA */
+      .cta {
+        text-align: center;
+        margin-top: 20px;
+      }
+      .cta a {
+        background: #f39c12;
+        color: white;
+        padding: 12px 25px;
+        border-radius: 6px;
+        text-decoration: none;
+        font-weight: bold;
+        font-size: 1.1em;
+        transition: 0.3s;
+      }
+      .cta a:hover {
+        background: #d35400;
+      }
+
+      /* FOOTER */
+     
+      /* RESPONSIVE */
+      @media (max-width: 768px) {
+        header h1 {
+          font-size: 2em;
+        }
+        .banner {
+          font-size: 1.8em;
+          height: 200px;
+          padding: 15px;
+        }
+        .container {
+          padding: 20px;
+        }
+        .section h2 {
+          font-size: 1.5em;
+        }
+        nav a {
+          display: inline-block;
+          margin: 8px;
+          font-size: 0.9em;
+        }
+      }
+
+      @media (max-width: 480px) {
+        header h1 {
+          font-size: 1.6em;
+        }
+        header p {
+          font-size: 0.9em;
+        }
+        .banner {
+          font-size: 1.3em;
+          height: 150px;
+        }
+        .card-body {
+          padding: 15px;
+        }
+        .cta a {
+          padding: 10px 18px;
+          font-size: 1em;
+        }
+      }
+      /* HEADER RESPONSIVE */
+header h1 {
+  font-size: clamp(1.6em, 5vw, 2.8em); /* otomatis menyesuaikan */
+}
+
+header p {
+  font-size: clamp(0.9em, 3.5vw, 1.3em);
+}
+
+/* BANNER RESPONSIVE */
+.banner h2 {
+  font-size: clamp(1.4em, 5.5vw, 2.8em);
+}
+
+.banner p {
+  font-size: clamp(0.9em, 4vw, 1.4em);
+}
+
+/* Supaya spasi tetap pas */
+@media (max-width: 768px) {
+  .banner {
+    height: auto;       /* biar fleksibel */
+    padding: 30px 15px;
+  }
+}
+@media (max-width: 768px) {
+  .banner {
+    min-height: 180px;      /* biar tetap muncul */
+    background-position: center center; /* selalu di tengah */
+  }
+}
+
+    footer {
+  background: #ffffff; /* putih elegan */
+  color: #444; /* teks abu gelap */
+  text-align: center;
+  padding: 25px 15px;
+  margin-top: 50px;
+  border-top: 3px solid #f39c12; /* aksen emas */
+  box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.05); /* bayangan halus */
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+footer .footer-container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+footer p {
+  margin: 0;
+  font-size: 14px;
+  color: #555;
+}
+
+footer span {
+  color: #f39c12;
+  font-weight: bold;
+}
+
+footer .footer-links {
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+footer .footer-links a {
+  color: #f39c12;
+  font-weight: 600;
+  text-decoration: none;
+  margin: 0 8px;
+  transition: color 0.3s, transform 0.2s;
+}
+
+footer .footer-links a:hover {
+  color: #222;
+  transform: scale(1.05); /* sedikit membesar saat hover */
+}
+
+
+    </style>
+  </head>
+  <body>
+    <!-- HEADER -->
+    <header>
+      <h1>Kontraktor Buk Ayu</h1>
+      <p>Sewa Alat Berat & Mobil • Armada Lengkap • Harga Terjangkau</p>
+    </header>
+
+    <!-- NAVBAR -->
+   <nav>
+  <a href="#tentang">Tentang Kami</a>
+  <a href="#armada">Armada</a>
+  <a href="#kontak">Kontak</a>
+</nav>
+<script>
+  const navLinks = document.querySelectorAll("nav a");
+  navLinks.forEach(link => {
+    link.addEventListener("click", () => {
+      navLinks.forEach(l => l.classList.remove("active"));
+      link.classList.add("active");
+    });
+  });
+</script>
+
+    <!-- BANNER -->
+    <div class="banner">
+  <h2>Solusi Proyek & Transportasi Anda 🚜🚛</h2>
+  <p>Armada Lengkap • Harga Terjangkau • Layanan Terpercaya</p>
+</div>
+
+
+    <!-- SECTION TENTANG -->
+    <div id="tentang" class="container section">
+      <h2>Tentang Kami</h2>
+      <p>
+        Kontraktor Buk Ayu adalah penyedia layanan
+        <b>sewa alat berat dan armada mobil</b>
+        yang siap mendukung berbagai kebutuhan proyek Anda. Dengan armada yang
+        lengkap dan harga kompetitif, kami berkomitmen untuk memberikan
+        pelayanan terbaik dengan kualitas dan ketepatan waktu yang dapat
+        dipercaya.
+      </p>
+    </div>
+
+    <!-- SECTION ARMADA -->
+    <!-- SECTION ARMADA -->
+    <div id="armada" class="container section">
+      <h2>Armada Kami</h2>
+      <div class="grid">
+        <!-- EXCAVATOR -->
+        <div class="card">
+          <img src="image/OIP.jpg" alt="Excavator" />
+          <div class="card-body">
+            <h3>Excavator</h3>
+            <p>
+              Alat berat serbaguna untuk penggalian, pengerukan, dan pemindahan
+              material.
+            </p>
+            <div class="price">Rp 2.500.000 / Hari</div>
+          </div>
+        </div>
+
+        <!-- BULLDOZER -->
+        <div class="card">
+          <img src="image/OIP2.jpg" alt="Bulldozer" />
+          <div class="card-body">
+            <h3>Bulldozer</h3>
+            <p>
+              Cocok untuk meratakan tanah, membuka lahan, dan mendorong material
+              berat.
+            </p>
+            <div class="price">Rp 3.000.000 / Hari</div>
+          </div>
+        </div>
+
+        <!-- DUMP TRUCK -->
+        <div class="card">
+          <img src="image/OIP3.jpg" alt="Dump Truck" />
+          <div class="card-body">
+            <h3>Dump Truck</h3>
+            <p>
+              Kendaraan angkut material proyek seperti pasir, tanah, dan batu.
+            </p>
+            <div class="price">Rp 1.800.000 / Hari</div>
+          </div>
+        </div>
+
+        <!-- TRITON DOUBLE CABIN -->
+        <div class="card">
+          <img
+            src="image/OIP4.jpg"
+            alt="Mitsubishi Triton Double Cabin"
+          />
+          <div class="card-body">
+            <h3>Triton Double Cabin</h3>
+            <p>
+              Mobil tangguh untuk lapangan dengan daya angkut penumpang & barang
+              sekaligus.
+            </p>
+            <div class="price">Rp 1.300.000 / Hari</div>
+          </div>
+        </div>
+
+        <!-- TRITON SINGLE CABIN -->
+        <div class="card">
+          <img
+            src="image/SOIP1.jpg"
+            alt="Mitsubishi Triton Single Cabin"
+          />
+          <div class="card-body">
+            <h3>Triton Single Cabin</h3>
+            <p>
+              Cocok untuk proyek dengan kebutuhan angkut barang lebih besar.
+            </p>
+            <div class="price">Rp 1.100.000 / Hari</div>
+          </div>
+        </div>
+
+        <!-- HILUX DOUBLE CABIN -->
+        <div class="card">
+          <img src="image/OIP5.jpg" alt="Toyota Hilux Double Cabin" />
+          <div class="card-body">
+            <h3>Hilux Double Cabin</h3>
+            <p>
+              Armada lapangan dengan ketangguhan maksimal dan kapasitas 5
+              penumpang.
+            </p>
+            <div class="price">Rp 1.250.000 / Hari</div>
+          </div>
+        </div>
+
+        <!-- HILUX SINGLE CABIN -->
+        <div class="card">
+          <img src="image/HOIP1.jpg" alt="Toyota Hilux Single Cabin" />
+          <div class="card-body">
+            <h3>Hilux Single Cabin</h3>
+            <p>
+              Praktis untuk angkut material ringan dan fleksibel di area proyek.
+            </p>
+            <div class="price">Rp 1.000.000 / Hari</div>
+          </div>
+        </div>
+
+        <!-- WHEEL LOADER -->
+        <div class="card">
+          <img src="image/WOIP1.jpg" alt="Wheel Loader" />
+          <div class="card-body">
+            <h3>Wheel Loader</h3>
+            <p>
+              Digunakan untuk memindahkan material lepas seperti pasir, tanah,
+              atau kerikil.
+            </p>
+            <div class="price">Rp 2.800.000 / Hari</div>
+          </div>
+        </div>
+      </div>
+
+     
+    <!-- SECTION KONTAK -->
+    <!-- Section Kontak -->
+<div id="kontak" class="container section">
+  <h2>Kontak Kami</h2>
+  <p>Hubungi kami melalui WhatsApp untuk informasi dan pemesanan.</p>
+  <div class="cta">
+    <a href="https://wa.me/6282258614785" target="_blank" class="wa-btn">
+      <img src="https://cdn-icons-png.flaticon.com/512/733/733585.png" alt="WhatsApp">
+      Chat WhatsApp
+    </a>
+  </div>
+
+<!-- Tombol Melayang WhatsApp -->
+<a href="https://wa.me/6282258614785" target="_blank" class="wa-float">
+  <img src="https://cdn-icons-png.flaticon.com/512/733/733585.png" alt="WhatsApp">
+</a>
+
+<style>
+/* Tombol WhatsApp di Section Kontak */
+.wa-btn {
+  display: inline-flex;
+  align-items: center;
+  background: #25D366;
+  color: white;
+  padding: 10px 18px;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 16px;
+  transition: 0.3s;
+}
+.wa-btn img {
+  width: 22px;
+  height: 22px;
+  margin-right: 8px;
+}
+.wa-btn:hover {
+  background: #1ebe5d;
+}
+
+/* Tombol WhatsApp Melayang */
+.wa-float {
+  position: fixed;
+  width: 60px;
+  height: 60px;
+  bottom: 20px;
+  right: 20px;
+  background: #25D366;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+  z-index: 1000;
+}
+.wa-float img {
+  width: 35px;
+  height: 35px;
+}
+.wa-float:hover {
+  background: #1ebe5d;
+}
+</style>
+
+<footer>
+  <div class="footer-container">
+    <p>© 2025 <span>Kontraktor Buk Ayu</span>. All Rights Reserved.</p>
+    <div class="footer-links">
+      <a href="#tentang">Tentang Kami</a> | 
+      <a href="#armada">Armada</a> | 
+      <a href="#kontak">Kontak</a>
+    </div>
+  </div>
+</footer>
+
+  </body>
+</html>
